@@ -1,0 +1,1 @@
+Coloque nesta pasta as fotos do site. Consulte o README.txt na pasta principal para ver os nomes esperados.

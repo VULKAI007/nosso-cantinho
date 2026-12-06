@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#641f35"><title>Nosso Primeiro Ano ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+<div class="site">
+<header class="hero">
+ <div class="hero-content"><div class="eyebrow">06 de dezembro de 2025 · 06 de dezembro de 2026</div>
+ <h1>Um ano de<br>nós dois ♡</h1><p>365 dias de histórias, sorrisos, carinho e momentos que quero guardar para sempre.</p>
+ <button class="btn primary" onclick="document.getElementById('tempo').scrollIntoView({behavior:'smooth'})">ENTRAR NO NOSSO CANTINHO ↓</button></div>
+</header>
+<main>
+<section class="section" id="tempo"><div class="heading"><div class="eyebrow">Cada segundo ao seu lado</div><h2>Nosso tempo</h2><p>Desde o momento que nos reecontramos!.</p></div>
+<div class="counter"><div style="font-size:32px;color:var(--burg)">♥</div><div class="countergrid">
+<div class="unit"><strong id="days">365</strong><span>Dias</span></div><div class="unit"><strong id="hours">00</strong><span>Horas</span></div><div class="unit"><strong id="minutes">00</strong><span>Minutos</span></div><div class="unit"><strong id="seconds">00</strong><span>Segundos</span></div>
+</div><div class="year">Que seja só o começo! ♡</div></div></section>
+<section class="section" id="fotos"><div class="heading"><div class="eyebrow">Pequenos pedaços da nossa história</div><h2>Nossas lembranças</h2><p>Alguns momentos que merecem ser revividos.</p></div>
+<div class="frame"><img id="photo" src="assets/foto-1.jpeg" alt="Fotografia do casal"><div class="caption" id="caption">Um dos nossos momentos favoritos ♡</div></div>
+<div class="controls"><button class="btn nav" id="prev" aria-label="Foto anterior">‹</button><span id="photoCount">1 / 5</span><button class="btn nav" id="next" aria-label="Próxima foto">›</button></div>
+</section>
+<section class="section" id="versoes"><div class="heading"><div class="eyebrow">Cada jeitinho seu que eu amo</div><h2>Suas versões ♡</h2><p>Quatro versões suas, cada uma com seu charme — e todas são minhas favoritas.</p></div>
+<div class="versions-grid">
+ <article class="version-card"><h3 class="version-title"><span>😴</span> Dorminhoca</h3><div class="version-photos"><img src="assets/versao-dorminhoca-1.jpeg" alt="Sua versão dorminhoca, foto 1"></div></article>
+ <article class="version-card"><h3 class="version-title"><span>🎭</span> Carnavalesca</h3><div class="version-photos"><img src="assets/versao-carnavalesca-1.jpeg" alt="Sua versão carnavalesca, foto 1"><img src="assets/versao-carnavalesca-2.jpeg" alt="Sua versão carnavalesca, foto 2"><img src="assets/versao-carnavalesca-3.jpeg" alt="Sua versão carnavalesca, foto 3"></div></article>
+ <article class="version-card"><h3 class="version-title"><span>💅</span> Estilosa</h3><div class="version-photos"><img src="assets/versao-estilosa-1.jpeg" alt="Sua versão estilosa, foto 1"><img src="assets/versao-estilosa-2.jpeg" alt="Sua versão estilosa, foto 2"><img src="assets/versao-estilosa-3.jpeg" alt="Sua versão estilosa, foto 3"></div></article>
+ <article class="version-card"><h3 class="version-title"><span>🍕</span> Comi Comi</h3><div class="version-photos"><img src="assets/versao-comida-1.jpeg" alt="Sua versão amante da comida, foto 1"><img src="assets/versao-comida-2.jpeg" alt="Sua versão amante da comida, foto 2"><img src="assets/versao-comida-3.jpeg" alt="Sua versão amante da comida, foto 3"></div></article>
+</div></section>
+<section class="section" id="carta"><div class="heading"><div class="eyebrow">De mim para você</div><h2>Uma cartinha</h2><p>Porque algumas coisas merecem ser ditas mais de uma vez.</p></div>
+<article class="letter"><p>Meu amor,
+
+Hoje faz um ano que continuou te amando, te gostando e apaixonado pelo seu jeitinho, sei que existem momentos difícies e que exigem paciência, mas isso faz parte da construção de um relacionamento, que esse seja o primeiro de  muitos anos.
+
+Obrigado por fazer parte da minha vida, por cada abraço, cada conversa,te AMOOO, PITICA.
+
+
+Feliz nosso primeiro ano. Eu te amo! ❤️</p><div class="signature">Com todo meu amor, ♡</div></article></section>
+<section class="section" id="jogo"><div class="heading"><div class="eyebrow">Uma brincadeira para nós</div><h2>Encontre os nossos pares</h2><p>Vire as cartas e encontre os pares iguais. Será que você consegue?</p></div>
+<div class="game"><div class="gameinfo"><span>Jogadas: <strong id="moves">0</strong></span><span>Pares encontrados: <strong id="pairs">0/8</strong></span></div>
+<div class="grid" id="grid" aria-label="Jogo da memória"></div><div class="message" id="message">Encontre os 8 pares para completar o desafio! ♡</div><button class="btn gamebtn" id="restart">JOGAR NOVAMENTE</button></div></section>
+</main>
+<footer class="footer"><div style="font-size:25px">♡</div><h2>Nossa história continua...</h2><p>Feito por zizinho, especialmente para você. ❤️</p></footer>
+</div>
+<script src="script.js" defer></script>
+</body></html>
