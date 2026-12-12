@@ -1,5 +1,5 @@
 // Data de início do namoro: 06/12/2025. Ajuste o horário se desejar.
-const start = new Date(2025, 11, 6, 0, 0, 0);
+const start = new Date(2025, 11, 7, 0, 0, 0);
 function updateCounter(){const s=Math.max(0,Math.floor((Date.now()-start)/1000));document.getElementById('days').textContent=Math.floor(s/86400);document.getElementById('hours').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');document.getElementById('minutes').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');document.getElementById('seconds').textContent=String(s%60).padStart(2,'0')}
 updateCounter();setInterval(updateCounter,1000);
 
